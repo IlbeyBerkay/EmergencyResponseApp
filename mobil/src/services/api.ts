@@ -2,7 +2,7 @@ import { Platform } from 'react-native';
 
 const LOCAL_BACKEND = 'http://127.0.0.1:5001';
 const REAL_DEVICE_BACKEND = 'http://192.168.43.235:5001'; // Mac LAN IP for real device testing
-const USE_REAL_DEVICE = true; // set to true when testing on your actual iPhone (Eda's iPhone)
+const USE_REAL_DEVICE = false; // set to true only when testing on your actual iPhone
 
 const apiHost = process.env.API_BASE_URL
   || (USE_REAL_DEVICE ? REAL_DEVICE_BACKEND : LOCAL_BACKEND);
